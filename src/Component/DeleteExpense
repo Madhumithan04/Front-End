@@ -1,0 +1,5 @@
+function deleteExpense(id){
+   setExpense(expense.filter((item)=>item.id != id))
+
+    
+  }
